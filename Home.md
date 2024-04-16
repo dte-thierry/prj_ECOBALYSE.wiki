@@ -1,6 +1,6 @@
 Bienvenue sur le projet : <b>DST_Textile-Impact-Sim wiki!</b>
 
-# Impact Environnemental des Textiles
+# Textiles & Environnement
 
 L'industrie textile est l'une des plus polluantes au monde<sup>1 , 2 , 3 , 4 , 5</sup>.    
     
@@ -24,7 +24,7 @@ __A voir également :__
     
 <i>En savoir plus</i> : <sup>1</sup>[Simulateur](https://ecobalyse.beta.gouv.fr/#/textile/simulator) , <sup>2</sup>[Explorateur](https://ecobalyse.beta.gouv.fr/#/explore/textile) , <sup>3</sup>[API](https://ecobalyse.beta.gouv.fr/#/api) , <sup>4</sup>[Documentation](https://fabrique-numerique.gitbook.io/ecobalyse) , <sup>5</sup>[GitHub](https://github.com/MTES-MCT/ecobalyse) , <sup>6</sup>[fashiongreenhub.org](https://www.fashiongreenhub.org/2023/08/31/lecobalyse-un-outil-pour-accelerer-la-mise-en-place-de-laffichage-environnemental/) , <sup>7</sup>[gorfou.fr](https://www.gorfou.fr/ecobalyse-calcule-vos-impacts-environnementaux/) , <sup>8</sup>[mtes-mct.github.io](https://mtes-mct.github.io/portail/startup/ecobalyse/)
 
-## Points Clefs
+# Points Clefs d'EcoBalyze
 
 __Voici quelques points clés à propos d'Écobalyse__ :
     
